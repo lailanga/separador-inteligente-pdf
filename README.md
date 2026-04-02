@@ -1,5 +1,7 @@
 # 📄 Separador Inteligente de PDFs
 
+[Baixar executável](https://github.com/lailanga/separador-inteligente-pdf/releases)
+
 ![Interface do sistema](assets/screenshot.png)
 
 Automatize a separação e organização de comprovantes em PDF em segundos.
