@@ -1,0 +1,6 @@
+1. Execute o programa
+2. Selecione o PDF
+3. Escolha a pasta de destino
+4. Aguarde o processamento
+
+Os arquivos serão gerados automaticamente organizados.

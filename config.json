@@ -1,0 +1,6 @@
+{
+  "input_pdf": "comprovantes.pdf",
+  "output_folder": "saida",
+  "template": "emp_{empenho}_liq_{liquidacao}_comp_{comprovante}.pdf",
+  "campos_ativos": ["empenho", "liquidacao", "comprovante"]
+}
